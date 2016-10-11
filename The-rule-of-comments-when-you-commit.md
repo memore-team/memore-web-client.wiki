@@ -1,0 +1,12 @@
+- :bug: `:bug:` Fix bug
+- :+1: `:+1:` Improve function
+- :sparkles: `:sparkles:` Add a partial function (the parts of one by one that make up function of :tada:)
+- :tada: `:tada:` Add a large function (Units that is deployed with a function name)
+- :recycle: `:recycle:` Refactoring
+- :shower: `:shower:` Remove functions unwanted and are no longer used
+- :green_heart: `:green_heart:` Modify the test fall function
+- :shirt: `:shirt:` Modify the error of lint
+- :rocket: `:rocket:` Improve performance
+- :heavy_plus_sign: `:heavy_plus_sign:` Add resources and library
+- :heavy_minus_sign: `:heavy_minus_sign:` Remove resources and library
+- :up: `:up:` Update resources and library
