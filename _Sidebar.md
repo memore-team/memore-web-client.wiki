@@ -1,1 +1,1 @@
-- [The rule of comments when you commit](https://github.com/AomidroPigg/aomidro-pigg/wiki/The-rule-of-comments-when-you-commit)
+- [The rule of comments when you commit](https://github.com/nabeliwo/memore/wiki/The-rule-of-comments-when-you-commit)
